@@ -16,9 +16,7 @@ st.divider()
 st.subheader(f"📋 Hoy tenemos {len(st.session_state.comidas)} platos")
 
 for item in st.session_state.comidas:
-    col1, col2 = st.columns([3, 1])
-    col1.write(f"**{item['plato']}**")
-    col2.write(f"S/ {item['precio']:.2f}")
+    st.write(f"🍛 **{item['plato']}** — S/ {item['precio']:.2f}")
 
 st.divider()
 st.subheader("➕ Agregar plato")
